@@ -41,7 +41,7 @@ class ArticleForm
 
                 MarkdownEditor::make('content')
                     ->label('Konten (Markdown)')
-                    ->fileAttachmentsDisk('public')               
+                    ->fileAttachmentsDisk('public')
                     ->fileAttachmentsDirectory('articles/attachments')
                     ->columnSpanFull(),
 

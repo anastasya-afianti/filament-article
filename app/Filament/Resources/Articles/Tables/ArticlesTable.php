@@ -37,12 +37,7 @@ class ArticlesTable
                     ->limit(40)
                     ->searchable()
                     ->sortable(),
-
-                // TextColumn::make('content')
-                //     ->label('Konten')
-                //     ->limit(50),
-                // // ->toggleable(isToggledHiddenByDefault: false),
-
+                    
                 TextColumn::make('slug')
                     ->label('Link Tambahan')
                     ->limit(40)
@@ -81,7 +76,6 @@ class ArticlesTable
                         TextEntry::make('published_at')
                             ->dateTime('d M Y H:i'),
 
-                        // <= ini full markdown
                         TextEntry::make('content')
                             ->markdown()
                             ->columnSpanFull(),
